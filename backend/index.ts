@@ -6,6 +6,7 @@ import authRouter from './routes/authRoutes'
 import userRouter from './routes/userRoutes'
 
 const app = express()
+app.set('trust proxy', 1)
 
 const corsOptions = {
   origin: process.env.FRONTEND_URL || 'http://localhost:5173',
@@ -21,14 +22,13 @@ app.use('/', authRouter)
 app.use('/', userRouter)
 
 app.use((err: Error, req: Request, res: Response, next: NextFunction) => {
-  console.log(err)
+  console.error(err)
   if (res.headersSent) {
     return next(err)
   }
 
   res.status(500).json({
     message: 'Something went wrong on the server side!',
-    error: err.message,
   })
 })
 

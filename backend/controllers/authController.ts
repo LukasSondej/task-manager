@@ -12,12 +12,12 @@ export const loginUser = async (req: Request, res: Response) => {
   const user = await prisma.user.findUnique({ where: { email: email } })
 
   if (!user) {
-    return res.status(404).json({ message: 'User not found' })
+    return res.status(401).json({ message: 'Invalid email or password' })
   } else {
     const isPasswordValid = await bcrypt.compare(password, user.password)
 
     if (!isPasswordValid) {
-      return res.status(401).json({ message: 'Invalid password' })
+      return res.status(401).json({ message: 'Invalid email or password' })
     } else {
       const accessToken = jwt.sign({ id: user.id }, ACCESS_SECRET, { expiresIn: '15m' })
       const refreshToken = jwt.sign({ id: user.id }, REFRESH_SECRET, { expiresIn: '15d' })
