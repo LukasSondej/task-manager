@@ -1,6 +1,5 @@
 # Task Manager App ☑️
 
-A full-stack web application for secure and efficient task management.
 A web app for managing tasks with user accounts. Login uses JWT access and refresh tokens, passwords are hashed with bcrypt.
 
 **🌐 Live Demo:** [https://task-manager-lukas-sondej.netlify.app](https://task-manager-lukas-sondej.netlify.app)
