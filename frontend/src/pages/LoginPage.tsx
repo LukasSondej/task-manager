@@ -93,6 +93,9 @@ export const LoginPage = () => {
               )}
             </Button>
           </form>
+          <p className="mt-4 text-center text-sm text-muted-foreground">
+            Demo account: demo@taskmanager.dev / Demo1234!
+          </p>
         </CardContent>
       </Card>
     </div>

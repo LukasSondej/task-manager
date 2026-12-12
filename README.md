@@ -1,9 +1,11 @@
 # Task Manager App ☑️
 
 A full-stack web application for secure and efficient task management.
-Built as a portfolio project to demonstrate end-to-end development skills with modern web technologies.
+A web app for managing tasks with user accounts. Login uses JWT access and refresh tokens, passwords are hashed with bcrypt.
 
 **🌐 Live Demo:** [https://task-manager-lukas-sondej.netlify.app](https://task-manager-lukas-sondej.netlify.app)
+
+Demo account: demo@taskmanager.dev / Demo1234!
 
 ---
 
@@ -13,8 +15,8 @@ Built as a portfolio project to demonstrate end-to-end development skills with m
 - **Task Management** – Create, edit, delete, and browse tasks with title, description and status.
 - **State Management** – Centralized and predictable application state handled with **Redux Toolkit**.
 - **Smart Validation** – End-to-end data validation on both frontend and backend using **Zod**.
-- **Error Handling** – Clear, user-friendly toast notifications for all error scenarios.
-- **Responsive UI** – Fully responsive design that works seamlessly on desktop and mobile.
+- **Error Handling** – Errors are shown as toast notifications.
+- **Responsive UI** – Works on desktop and mobile.
 - **Unit Testing** – Core business logic and Redux slices are covered by unit tests using **Vitest**.
 
 ---
