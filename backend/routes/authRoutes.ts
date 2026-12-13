@@ -1,5 +1,5 @@
 import { Router } from 'express'
-import rateLimit from 'express-rate-limit'
+import { rateLimit } from 'express-rate-limit'
 import { loginUser, logOutUser, refreshToken } from '../controllers/authController'
 import { verifyToken } from '../middlewares/authMiddleware'
 
